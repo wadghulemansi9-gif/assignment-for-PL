@@ -1,3 +1,6 @@
+
+#include <stdio.h>
+
 union Data
 {
     int i;

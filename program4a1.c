@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 int main() {
 int number ;
@@ -9,3 +10,7 @@ else
   printf("The number is odd\n",number);
 return 0;
 }
+
+//output 
+Enter a number: 7
+The number is odd

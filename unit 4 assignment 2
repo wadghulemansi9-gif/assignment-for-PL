@@ -17,3 +17,7 @@ int main()
 
     return 0;
 }
+//output 
+Size of integer: 4 bytes
+Size of character: 1 byte
+Size of union: 4 bytes

@@ -1,3 +1,4 @@
+
 #include <stdio.h>
 int main() {
 int number;
@@ -10,3 +11,6 @@ printf("the number is xero\n");
 
 return 0:
 }
+//output 
+Enter a number: 0
+the number is zero

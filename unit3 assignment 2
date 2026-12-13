@@ -28,3 +28,13 @@ int main()
 
     return 0;
 }
+//output 
+Enter the number of elements: 5
+Enter array elements:
+10
+25
+7
+40
+15
+
+Maximum element = 40

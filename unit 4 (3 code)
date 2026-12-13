@@ -25,3 +25,12 @@ int main()
 
     return 0;
 }
+//output 
+Size of union = 20 bytes
+
+Float value = 12.50
+
+String value = Hello
+
+Size of float = 4 bytes
+Size of string = 20 bytes

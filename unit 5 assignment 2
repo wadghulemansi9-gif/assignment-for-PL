@@ -20,3 +20,7 @@ int main()
 
     return 0;
 }
+//output 
+First number = 10
+Second number = 20
+Sum = 30

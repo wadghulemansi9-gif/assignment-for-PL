@@ -28,3 +28,7 @@ int main()
 
     return 0;
 }
+//output 
+After swapping:
+a = 20
+b = 10

@@ -16,3 +16,7 @@ int main()
 
     return 0;
 }
+//output 
+Size of integer: 4 bytes
+Size of float: 4 bytes
+Size of union: 4 bytes

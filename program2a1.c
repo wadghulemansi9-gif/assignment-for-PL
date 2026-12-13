@@ -11,3 +11,7 @@ b=c;
 printf("after swapping: a=%d, b=%d, a,b);
   return 0;
   }
+
+//output 
+before swapping: a=10, b=20
+after swapping: a=20, b=10

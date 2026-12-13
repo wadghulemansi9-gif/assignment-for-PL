@@ -30,3 +30,6 @@ int main()
 
     return 0;
 }
+//output 
+Reversed array:
+50 40 30 20 10
